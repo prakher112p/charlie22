@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+#bravo{
+    display: flex;
+    position: relative;
+    width: 100%;
+    height: 130%;
+    background-color:antiquewhite;
+}
+
+#alpha{ 
+    position:absolute;
+    box-shadow: 0px 2px 10px rgba(0, 0, 2, 2);
+    border-radius: 25px;   
+    width: 900px;
+    height: 400px;
+    margin: 60px;
+    padding-left: 20px;
+    padding-top: 20px;
+    background-color: rgb(255, 255, 255);
+}
+#hexi{
+    position: absolute;
+    top: 10%;
+    left: 85%;
+    border-radius: 10px ;
+    width: 100px;
+    padding:10px ;
+    background-color: blueviolet;
+}
+#hi{
+    width: 40%;
+    height: 40%;
+    margin-left: 26%;
+    margin-top: 13%;
+}
+#HUII{
+    position: absolute;
+    font: size 1.2em;
+    left: 31%;
+}
+#charlie{
+    position: relative;
+    position: absolute;
+    box-shadow: 0px 2px 10px rgba(0, 0, 2, 2);
+    border-radius: 25px;
+    width: 40%;
+    height: 450px;
+    margin-left: 950px;
+    top: 1px;
+    background-color: rgb(255, 255, 255);
+}
+#hoi2{
+    margin:19px 0px 0px 20px ;
+}
+#everest2{
+    margin: 15px 0px 0px 19px;
+}
+#sym1{
+    margin:50px 0px 0px 40px;
+    width:12px ;
+    height:12px ;
+    border-radius: 50%;
+    background-color: blue;
+}
+#sym2{
+    margin:60px 0px 0px 40px;
+    width:12px ;
+    height:12px ;
+    border-radius: 50%;
+    background-color: brown;
+}
+#sym3{
+    margin:65px 0px 0px 40px;
+    width:12px ;
+    height:12px ;
+    border-radius: 50%;
+    background-color: chartreuse;
+
+}
+#sym4{
+     margin:70px 0px 0px 40px;
+    width:12px ;
+    height:12px ;
+    border-radius: 50%;
+    background-color: rgb(168, 177, 168);
+
+}
+#p1{
+ position:absolute;
+ left: -70px;
+ bottom: 293px; 
+}
+#p2{
+    position:absolute;
+    left: -70px;
+    bottom: 220px;
+}
+#p3{
+    position:absolute;
+ left: -70px;
+ bottom: 142px;
+}
+#p4{
+    position:absolute;
+ left: -70px;
+ bottom: 60px;
+}
+#symbol1{
+    position: absolute;
+    bottom: 284px;
+    left: 80%;
+    width:40px ;
+    height:40px ;
+}
+#symbol2{
+position: absolute;
+    bottom: 205px;
+    left: 80%;
+    width: 40px;
+    height: 40px;
+}
+#symbol3{
+    position: absolute;
+    bottom: 133px;
+    left: 80%;
+    width:40px ;
+    height:40px ;
+}
+#symbol4{
+    position: absolute;
+    bottom: 55px;
+    left: 80%;
+    width:40px ;
+    height:40px ;
+    
+}
+#delta{
+     position: relative;
+    position: absolute;
+    box-shadow: 0px 2px 10px rgba(0, 0, 2, 2);
+    border-radius: 25px;
+    width: 41%;
+    height: 400px;
+    margin-left: 950px;
+    top: 500px;
+    background-color: rgb(255, 255, 255);
+}
+#circle1{
+    width: 150px;
+    height: 150px;
+    border: 10px solid rgb(185, 160, 160);
+    border-radius: 50%;
+    margin:30px 0px 0px 110px;
+    padding: 13%;
+    
+}
+#flexbox{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 7%;
+}
+#flexbox1{
+    display: flex;
+    justify-content: center;
+    gap: 78px;
+    margin-top: 1%;
+} 
+h4{
+    margin-left: 38%;
+    margin-top: 25px;
+}
+#himiss{
+    width:55px;
+    height:55px;
+    margin-left: 46%;
+    margin-top: 2%;
+}
