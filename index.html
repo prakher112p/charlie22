@@ -1,82 +1,164 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Todo List</title>
+
     <link rel="stylesheet" href="style.css">
-    <style>
-        #everest{
-            color: rgb(133, 131, 131);
-        }
-        #hexi{
-            color:white;
-        }
-        #miss{
-            color: rgb(110, 106, 106);
-        }
-        #everest2{
-            color: rgb(86, 84, 84);
-        }
-        #m1{
-            color: blue;
-        }
-        #m2{
-            color: orange;
-        }
-        #m3{
-            color: chartreuse;
-        }
-        .a{
-            color: rgb(41, 38, 38);
-        }
-        
-    </style> 
 </head>
+
 <body>
-    <div id="bravo">
-         <div id="alpha">
-         <h1 id="hoi">Todo list</h1>
-         <h3 id="everest">Today</h3>
-         <div id="hexi"> + New Task </div>
-         <img id="hi" src="https://www.svgrepo.com/show/530640/pen.svg" alt="">
-         <H3 id="HUII"> busy scrolling! write your task insted</H3 </div>
-    <div id="charlie">
-         <h1 id="hoi2"> Daily task</h1>
-         <h3 id="everest2">Labels</h3>
-         <div id="sym1"> </div>
-         <div id="sym2"></div>
-         <div id="sym3"></div>
-         <div id="sym4"></div>
-         <h4 id="p1">Productivity</h4>
-         <h4 id="p2">Shopping</h4>
-         <h4 id="p3">Exercise</h4>
-         <h4 id="p4">Meditation</h4>
-         <img id="symbol1" src="https://www.svgrepo.com/show/530661/genetic-data.svg" alt="">
-         <img id="symbol2" src="https://www.svgrepo.com/show/513355/shopping-card.svg" alt="">
-         <img id="symbol3" src="https://www.svgrepo.com/show/409693/gym.svg" alt="">
-         <img id="symbol4" src="https://www.svgrepo.com/show/49514/meditation.svg" alt="">
-    </div>
-       
-    <div id="delta">
-        <div id="circle1"> <h1>0%</h1></div>
-    <div id="flexbox">
-        <div ><h2 id="m1">0</h2></div>
-        <div ><h2 id="m2">0</h2></div>
-        <div ><h2 id="m3">0</h2></div>
-    </div>
-    <div id="flexbox1">
-        <div class="a"><h3 >total</h3></div>
-        <div class="a"><h3 >done</h3></div>
-        <div class="a"><h3 >left</h3></div>
-    </div>
-    <h4 class="a">Achievements</h4>
-    <img id="himiss" src="https://www.svgrepo.com/show/485180/trophy.svg" alt="">
+
+    <main class="dashboard">
+
+        <!-- ================= TODO SECTION ================= -->
+        <section class="card todo-card">
+
+            <div class="todo-header">
+                <div>
+                    <h1>Todo List</h1>
+                    <h3 class="subtitle">Today</h3>
+                </div>
+
+                <button class="new-task">
+                    + New Task
+                </button>
+            </div>
+
+            <div class="empty-todo">
+
+                <img
+                    src="https://www.svgrepo.com/show/530640/pen.svg"
+                    alt="Write a task"
+                    class="pen-icon"
+                >
+
+                <h3>
+                    Busy scrolling? Write your task instead.
+                </h3>
+
+            </div>
+
+        </section>
 
 
+        <!-- ================= DAILY TASKS ================= -->
+        <section class="card daily-card">
 
-    </div>
-            
-    </div>
+            <h2>Daily Task</h2>
+
+            <h3 class="section-label">
+                Labels
+            </h3>
+
+            <div class="task-list">
+
+                <div class="task-item">
+                    <span class="task-dot productivity"></span>
+
+                    <span class="task-name">
+                        Productivity
+                    </span>
+
+                    <img
+                        src="https://www.svgrepo.com/show/530661/genetic-data.svg"
+                        alt="Productivity"
+                    >
+                </div>
+
+
+                <div class="task-item">
+                    <span class="task-dot shopping"></span>
+
+                    <span class="task-name">
+                        Shopping
+                    </span>
+
+                    <img
+                        src="https://www.svgrepo.com/show/513355/shopping-card.svg"
+                        alt="Shopping"
+                    >
+                </div>
+
+
+                <div class="task-item">
+                    <span class="task-dot exercise"></span>
+
+                    <span class="task-name">
+                        Exercise
+                    </span>
+
+                    <img
+                        src="https://www.svgrepo.com/show/409693/gym.svg"
+                        alt="Exercise"
+                    >
+                </div>
+
+
+                <div class="task-item">
+                    <span class="task-dot meditation"></span>
+
+                    <span class="task-name">
+                        Meditation
+                    </span>
+
+                    <img
+                        src="https://www.svgrepo.com/show/49514/meditation.svg"
+                        alt="Meditation"
+                    >
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROGRESS SECTION ================= -->
+        <section class="card progress-card">
+
+            <div class="progress-circle">
+                <span>0%</span>
+            </div>
+
+
+            <div class="statistics">
+
+                <div class="stat">
+                    <h2 class="total-number">0</h2>
+                    <p>Total</p>
+                </div>
+
+                <div class="stat">
+                    <h2 class="done-number">0</h2>
+                    <p>Done</p>
+                </div>
+
+                <div class="stat">
+                    <h2 class="left-number">0</h2>
+                    <p>Left</p>
+                </div>
+
+            </div>
+
+
+            <div class="achievements">
+
+                <h4>Achievements</h4>
+
+                <img
+                    src="https://www.svgrepo.com/show/485180/trophy.svg"
+                    alt="Achievements"
+                >
+
+            </div>
+
+        </section>
+
+    </main>
+
 </body>
 </html>
+```
